@@ -1,6 +1,12 @@
 packages:
   - 'demo'
 
+# vite-plus is pinned to an exact 1.9.0 in package.json: 1.10.0 crashes the
+# TypeScript 6.0.3 checker that vue-tsc drives in this repo with
+# "Debug Failure. False expression: parameter should have errors when
+# reporting errors". Remove the pin once a later vite-plus passes
+# `pnpm run typecheck` here. https://github.com/voidzero-dev/vite-plus/releases
+
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
@@ -33,4 +39,3 @@ minimumReleaseAgeExclude:
   - happy-dom
   - sass
   - lint-staged
-  - tsdown@0.23.2
