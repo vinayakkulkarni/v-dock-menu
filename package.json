@@ -64,7 +64,7 @@
     "is-ci": "^4.1.0",
     "lint-staged": "^17.7.0",
     "sass": "^1.109.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "unplugin-vue": "^8.0.1",
     "vite-plus": "1.9.0",
     "vue": "^3.5.47",
